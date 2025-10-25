@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>호주 브리즈번과 한국 인천 비교 웹매거진</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .hero-bg { background: linear-gradient(to right, #8EC5FC, #E0C3FC); }
+    .section { padding: 4rem 1rem; }
+    .card { transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 10px 15px rgba(0,0,0,0.15); }
+    .accordion-content { display: none; transition: max-height 0.3s ease; overflow: hidden; }
+    .accordion-content.open { display: block; }
+    .accordion-header { cursor: pointer; }
+  </style>
+</head>
+<body class="text-gray-800 bg-gray-50">  <!-- Hero Section -->  <section class="hero-bg text-center text-white py-20">
+    <h1 class="text-5xl font-bold mb-4">호주 브리즈번과 한국 인천 비교 프로젝트</h1>
+    <p class="text-lg">두 도시의 교육, 문화, 환경, 그리고 생활을 비교하며 새로운 시각으로 세상을 배우다</p>
+  </section>  <!-- Team Section -->  <section class="section bg-white text-center">
+    <h2 class="text-3xl font-bold mb-6">팀 소개: SWrise</h2>
+    <p class="max-w-3xl mx-auto mb-8 text-gray-700">SWrise는 기술을 배우는 데 그치지 않고, 함께 성장하자는 바람을 담아 만든 팀입니다. 한국 인천과 호주 브리즈번의 문화·관광지를 탐방하고, 웹 매거진 형식으로 디지털 콘텐츠를 제작하며, 체험과 비교를 통해 국제 감각과 디지털 협업 능력을 함께 키우고자 합니다.</p>
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+      <div class="card bg-gray-100 p-6 rounded-2xl shadow-md">
+        <img src="https://source.unsplash.com/100x100/?portrait,1" alt="김시원" class="mx-auto rounded-full mb-3 border-2 border-blue-300" />
+        <h3 class="font-semibold text-lg">김시원</h3>
+        <p class="text-sm text-gray-600">팀장 · 기획 및 디자인</p>
+      </div>
+      <div class="card bg-gray-100 p-6 rounded-2xl shadow-md">
+        <img src="https://source.unsplash.com/100x100/?portrait,2" alt="박정미" class="mx-auto rounded-full mb-3 border-2 border-green-300" />
+        <h3 class="font-semibold text-lg">박정미</h3>
+        <p class="text-sm text-gray-600">자료 조사 및 편집</p>
+      </div>
+      <div class="card bg-gray-100 p-6 rounded-2xl shadow-md">
+        <img src="https://source.unsplash.com/100x100/?portrait,3" alt="안예지" class="mx-auto rounded-full mb-3 border-2 border-pink-300" />
+        <h3 class="font-semibold text-lg">안예지</h3>
+        <p class="text-sm text-gray-600">문화·환경 섹션 담당</p>
+      </div>
+      <div class="card bg-gray-100 p-6 rounded-2xl shadow-md">
+        <img src="https://source.unsplash.com/100x100/?portrait,4" alt="표서현" class="mx-auto rounded-full mb-3 border-2 border-purple-300" />
+        <h3 class="font-semibold text-lg">표서현</h3>
+        <p class="text-sm text-gray-600">교육·학교생활 섹션 및 문장 구성</p>
+      </div>
+    </div>
+  </section>  <!-- Accordion Sections -->  <section class="section max-w-5xl mx-auto space-y-4"><!-- Education -->
+<div class="bg-blue-100 rounded-xl">
+  <button class="accordion-header w-full text-left p-4 font-semibold text-blue-800">교육 비교</button>
+  <div class="accordion-content bg-blue-50 p-4 rounded-b-xl">
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-6">
+      <div>
+        <h3 class="font-semibold text-lg">브리즈번</h3>
+        <p>브리즈번의 학교는 자유롭고 학생 중심의 수업 분위기를 가지고 있으며, 토론과 발표 중심으로 학습이 이루어집니다.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold text-lg">인천</h3>
+        <p>인천의 학교는 체계적이고 집중적인 수업 방식을 따르며, 시험과 발표 모두를 통해 학생의 성장을 평가합니다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- City Facilities -->
+<div class="bg-green-100 rounded-xl">
+  <button class="accordion-header w-full text-left p-4 font-semibold text-green-800">도시시설 비교</button>
+  <div class="accordion-content bg-green-50 p-4 rounded-b-xl">
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-6">
+      <div>
+        <img src="https://source.unsplash.com/600x400/?brisbane,city" alt="브리즈번 도시" class="rounded-xl mb-2" />
+        <p>브리즈번은 자연과 도시가 조화를 이룬 도시로, 공원과 강변 산책로가 잘 정비되어 있습니다.</p>
+      </div>
+      <div>
+        <img src="https://source.unsplash.com/600x400/?incheon,city" alt="인천 도시" class="rounded-xl mb-2" />
+        <p>인천은 첨단 산업과 교통 중심지이며, 쇼핑몰과 문화 공간 등 다양한 인프라가 발달했습니다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Culture -->
+<div class="bg-pink-100 rounded-xl">
+  <button class="accordion-header w-full text-left p-4 font-semibold text-pink-800">문화 비교</button>
+  <div class="accordion-content bg-pink-50 p-4 rounded-b-xl">
+    <div class="grid sm:grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h3 class="font-semibold">브리즈번</h3>
+        <p>자유롭고 개방적인 문화 속에서 시민 참여형 문화 행사가 활발합니다.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold">인천</h3>
+        <p>전통과 현대가 공존하며, 다양한 공연과 전시가 열립니다.</p>
+      </div>
+      <div>
+        <h3 class="font-semibold">공통점</h3>
+        <p>두 도시 모두 예술과 교육을 중요하게 여기며, 시민의 문화적 삶을 풍요롭게 만듭니다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Environment -->
+<div class="bg-yellow-100 rounded-xl">
+  <button class="accordion-header w-full text-left p-4 font-semibold text-yellow-800">환경 비교</button>
+  <div class="accordion-content bg-yellow-50 p-4 rounded-b-xl">
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-6">
+      <div>
+        <img src="https://source.unsplash.com/600x400/?brisbane,park" alt="브리즈번 자연" class="rounded-xl mb-2" />
+        <p>브리즈번은 도시 곳곳에 녹지가 많고 시민들은 야외활동을 즐깁니다.</p>
+      </div>
+      <div>
+        <img src="https://source.unsplash.com/600x400/?incheon,park" alt="인천 자연" class="rounded-xl mb-2" />
+        <p>인천은 바다와 산이 어우러진 도시로, 최근 친환경 정책이 확대되고 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- School Life -->
+<div class="bg-purple-100 rounded-xl">
+  <button class="accordion-header w-full text-left p-4 font-semibold text-purple-800">학교생활 차이</button>
+  <div class="accordion-content bg-purple-50 p-4 rounded-b-xl">
+    <p>브리즈번 학생들은 자유롭게 의견을 나누며 방과 후 활동을 즐기고, 인천 학생들은 체계적 수업과 학습에 몰입합니다. 두 나라 모두 학생들이 성실하게 미래를 준비합니다.</p>
+  </div>
+</div>
+
+  </section>  <script>
+    const headers = document.querySelectorAll('.accordion-header');
+    headers.forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.classList.toggle('open');
+      });
